@@ -4,6 +4,9 @@ I build responsive, user-friendly websites and web apps using HTML, CSS, JavaScr
 #Creative Front-End Developer focused on making websites that look great and work smoothly.  
 Skilled in technical problem-solving to develop user-friendly solutions for businesses and individuals.
 
+#Also I have completed and Frontend Course from FelixIts,Pune and also during my course period i have work and develop some small projects also i have work on an live project which Employability Portfolio Project based on react, tailwind, semantic html, css. worked as a team member, developed dynamic, scalable ui and responsive components
+
+
 #Frontend: HTML, CSS, Bootstrap, Tailwind CSS, JavaScript, React  
 #Tools: VS Code, XAMPP, Figma, Canva, Android Studio  
 
